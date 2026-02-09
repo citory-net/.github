@@ -10,6 +10,7 @@
   I`m developing things that should not be developed.
 </p>
 
+<h2 align="center">For prodaction only. Nothing more.</h2>
 <h2 align="center">Это чисто для хранения рабочих репозиториев. Ничего более.</h2>
 
 <H1 align="center">-==[ Socials ]==-</H1>
