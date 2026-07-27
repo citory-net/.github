@@ -1,17 +1,21 @@
 <p align="center">
-	<img src="https://raw.githubusercontent.com/Delta-Factory/.github/refs/heads/main/profile/img/Project_Void.png" alt="Project~Void background">
+	<img src="https://raw.githubusercontent.com/Nionim/Nionim/refs/heads/main/image/Project_Void.png" alt="Project~Void background">
 </p>
 
-<H1 align="center">-==[ citory.net ]==-</H1>
+---
 
-<p align="center">
-  Owner: Nionim (DeltaCion | DeltaTaumaCion | C!tory¿)
-  <br>
-  I`m developing things that should not be developed.
-</p>
+```json
+{
+	"citory.net": {
+		"Owner": ["Nionim", "DeltaCion", "Citory"],
+		"Meow?": "Meowmeowmeow"
+	},
+	"Org maded for prodaction only.": "Nothing more there.",
+	"Организация чисто для продакшена.": "Тут больше ничего нет."
+}
+```
 
-<h2 align="center">For prodaction only. Nothing more.</h2>
-<h2 align="center">Это чисто для хранения рабочих репозиториев. Ничего более.</h2>
+---
 
 <H1 align="center">-==[ Socials ]==-</H1>
 
